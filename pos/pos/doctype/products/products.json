@@ -1,0 +1,137 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-09-12 16:22:17.871698",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "product_descriptions_section",
+  "blob",
+  "product_image",
+  "name1",
+  "price",
+  "category",
+  "column_break_srcr",
+  "description",
+  "stock_level",
+  "sku",
+  "reorder_threshold",
+  "supplier",
+  "delivery",
+  "alert",
+  "ordered_item",
+  "in_store_order"
+ ],
+ "fields": [
+  {
+   "fieldname": "product_descriptions_section",
+   "fieldtype": "Section Break",
+   "label": "Product Descriptions"
+  },
+  {
+   "fieldname": "blob",
+   "fieldtype": "Image",
+   "label": "BLOB",
+   "options": "product_image"
+  },
+  {
+   "fieldname": "product_image",
+   "fieldtype": "Attach Image",
+   "label": "Product Image"
+  },
+  {
+   "fieldname": "name1",
+   "fieldtype": "Data",
+   "label": "Name"
+  },
+  {
+   "fieldname": "price",
+   "fieldtype": "Float",
+   "label": "Price"
+  },
+  {
+   "fieldname": "category",
+   "fieldtype": "Data",
+   "label": "Category"
+  },
+  {
+   "fieldname": "column_break_srcr",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Small Text",
+   "label": "Description"
+  },
+  {
+   "fieldname": "stock_level",
+   "fieldtype": "Int",
+   "label": "Stock Level"
+  },
+  {
+   "fieldname": "sku",
+   "fieldtype": "Data",
+   "label": "SKU"
+  },
+  {
+   "fieldname": "reorder_threshold",
+   "fieldtype": "Int",
+   "label": "Reorder Threshold"
+  },
+  {
+   "fieldname": "supplier",
+   "fieldtype": "Data",
+   "label": "Supplier"
+  },
+  {
+   "fieldname": "delivery",
+   "fieldtype": "Data",
+   "label": "Delivery"
+  },
+  {
+   "fieldname": "alert",
+   "fieldtype": "Data",
+   "label": "Alert"
+  },
+  {
+   "fieldname": "ordered_item",
+   "fieldtype": "Data",
+   "label": "Ordered Item"
+  },
+  {
+   "fieldname": "in_store_order",
+   "fieldtype": "Data",
+   "label": "In Store Order"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-11-11 18:34:30.849017",
+ "modified_by": "Administrator",
+ "module": "Pos",
+ "name": "Products",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "read": 1,
+   "role": "Customer"
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

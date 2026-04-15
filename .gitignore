@@ -1,0 +1,20 @@
+.DS_Store
+*.pyc
+*.egg-info
+*.swp
+tags
+node_modules
+__pycache__
+dist/
+build/
+*.log
+.env
+
+# Build assets and generated files
+pos/public/frontend/assets/
+pos/public/frontend/index.html
+pos/www/rg28-pos.html
+
+# Generated build files
+*.js.map
+yarn.lock

@@ -1,0 +1,180 @@
+{
+ "actions": [],
+ "creation": "2025-11-27 20:30:00",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "general_settings_section",
+  "store_name",
+  "store_address",
+  "store_contact",
+  "currency",
+  "column_break_1",
+  "tax_rate",
+  "receipt_footer",
+  "loyalty_settings_section",
+  "enable_loyalty_program",
+  "points_per_currency",
+  "points_to_currency_conversion",
+  "column_break_2",
+  "minimum_points_to_redeem",
+  "max_discount_percentage",
+  "pos_settings_section",
+  "enable_rfid_scanner",
+  "auto_print_receipt",
+  "column_break_3",
+  "allow_negative_stock",
+  "show_stock_warning"
+ ],
+ "fields": [
+  {
+   "fieldname": "general_settings_section",
+   "fieldtype": "Section Break",
+   "label": "General Settings"
+  },
+  {
+   "default": "RG28 Auto Parts",
+   "fieldname": "store_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Store Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "store_address",
+   "fieldtype": "Small Text",
+   "label": "Store Address"
+  },
+  {
+   "fieldname": "store_contact",
+   "fieldtype": "Data",
+   "label": "Store Contact Number"
+  },
+  {
+   "default": "PHP",
+   "fieldname": "currency",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Currency",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "tax_rate",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Tax Rate (%)",
+   "reqd": 1
+  },
+  {
+   "default": "Thank you for your business!",
+   "fieldname": "receipt_footer",
+   "fieldtype": "Small Text",
+   "label": "Receipt Footer Text"
+  },
+  {
+   "fieldname": "loyalty_settings_section",
+   "fieldtype": "Section Break",
+   "label": "Loyalty Program Settings"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_loyalty_program",
+   "fieldtype": "Check",
+   "label": "Enable Loyalty Program"
+  },
+  {
+   "default": "1",
+   "description": "How many points customer earns per peso spent",
+   "fieldname": "points_per_currency",
+   "fieldtype": "Float",
+   "label": "Points Earned Per Currency Unit"
+  },
+  {
+   "default": "0.01",
+   "description": "How much each point is worth in currency (e.g., 0.01 = 1 point = \u20b10.01)",
+   "fieldname": "points_to_currency_conversion",
+   "fieldtype": "Float",
+   "label": "Points to Currency Conversion Rate"
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "100",
+   "description": "Minimum points required before customer can redeem",
+   "fieldname": "minimum_points_to_redeem",
+   "fieldtype": "Int",
+   "label": "Minimum Points to Redeem"
+  },
+  {
+   "default": "50",
+   "description": "Maximum percentage of total that can be paid with points",
+   "fieldname": "max_discount_percentage",
+   "fieldtype": "Float",
+   "label": "Maximum Discount Percentage from Points"
+  },
+  {
+   "fieldname": "pos_settings_section",
+   "fieldtype": "Section Break",
+   "label": "POS Settings"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_rfid_scanner",
+   "fieldtype": "Check",
+   "label": "Enable RFID Scanner"
+  },
+  {
+   "default": "0",
+   "fieldname": "auto_print_receipt",
+   "fieldtype": "Check",
+   "label": "Auto Print Receipt After Payment"
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "allow_negative_stock",
+   "fieldtype": "Check",
+   "label": "Allow Negative Stock"
+  },
+  {
+   "default": "1",
+   "fieldname": "show_stock_warning",
+   "fieldtype": "Check",
+   "label": "Show Low Stock Warning"
+  }
+ ],
+ "issingle": 1,
+ "links": [],
+ "modified": "2025-11-27 20:37:02.499782",
+ "modified_by": "Administrator",
+ "module": "Pos",
+ "name": "POS Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

@@ -1,0 +1,101 @@
+[
+  {
+    "doctype": "Supplier",
+    "name": "SUP-001",
+    "name1": "Honda Parts Philippines",
+    "contact_no": "+63 912 345 6789"
+  },
+  {
+    "doctype": "Supplier",
+    "name": "SUP-002",
+    "name1": "Yamaha Genuine Parts",
+    "contact_no": "+63 923 456 7890"
+  },
+  {
+    "doctype": "Supplier",
+    "name": "SUP-003",
+    "name1": "Suzuki Motor Parts",
+    "contact_no": "+63 934 567 8901"
+  },
+  {
+    "doctype": "Products",
+    "name": "PROD-001",
+    "name1": "Performance Exhaust System",
+    "price": 4500.0,
+    "category": "Exhaust Systems",
+    "description": "High-performance stainless steel exhaust system",
+    "stock_level": 15,
+    "sku": "EXH-001",
+    "reorder_threshold": 5,
+    "supplier": "SUP-001"
+  },
+  {
+    "doctype": "Products",
+    "name": "PROD-002",
+    "name1": "Racing Air Filter",
+    "price": 750.0,
+    "category": "Air Filters",
+    "description": "High-flow air filter for better performance",
+    "stock_level": 45,
+    "sku": "AIR-001",
+    "reorder_threshold": 10,
+    "supplier": "SUP-001"
+  },
+  {
+    "doctype": "Products",
+    "name": "PROD-003",
+    "name1": "Sport Seat Cover",
+    "price": 1200.0,
+    "category": "Seat Covers",
+    "description": "Premium waterproof seat cover",
+    "stock_level": 30,
+    "sku": "SEAT-001",
+    "reorder_threshold": 8,
+    "supplier": "SUP-002"
+  },
+  {
+    "doctype": "Products",
+    "name": "PROD-004",
+    "name1": "Off-Road Tires (Pair)",
+    "price": 5000.0,
+    "category": "Tires",
+    "description": "Durable off-road motorcycle tires",
+    "stock_level": 8,
+    "sku": "TIRE-001",
+    "reorder_threshold": 4,
+    "supplier": "SUP-002"
+  },
+  {
+    "doctype": "Products",
+    "name": "PROD-005",
+    "name1": "LED Headlight Bulb",
+    "price": 850.0,
+    "category": "Lighting",
+    "description": "Super bright LED headlight bulb",
+    "stock_level": 60,
+    "sku": "LIGHT-001",
+    "reorder_threshold": 15,
+    "supplier": "SUP-003"
+  },
+  {
+    "doctype": "Customer",
+    "name": "CUST-001",
+    "name1": "Juan Dela Cruz",
+    "contact_number": "+63 917 123 4567",
+    "customer_type": "Regular"
+  },
+  {
+    "doctype": "Customer",
+    "name": "CUST-002",
+    "name1": "Maria Santos",
+    "contact_number": "+63 928 234 5678",
+    "customer_type": "VIP"
+  },
+  {
+    "doctype": "Customer",
+    "name": "CUST-003",
+    "name1": "Pedro Garcia",
+    "contact_number": "+63 939 345 6789",
+    "customer_type": "Regular"
+  }
+]

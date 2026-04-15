@@ -1,0 +1,28 @@
+{
+	"compilerOptions": {
+		"baseUrl": ".",
+		"paths": {
+			"@/*": ["src/*"],
+			"@/components/*": ["src/components/*"],
+			"@/composables/*": ["src/composables/*"],
+			"@/composables/pages/*": ["src/composables/pages/*"],
+			"@/composables/auth/*": ["src/composables/auth/*"],
+			"@/composables/cart/*": ["src/composables/cart/*"],
+			"@/composables/products/*": ["src/composables/products/*"],
+			"@/composables/customers/*": ["src/composables/customers/*"],
+			"@/composables/orders/*": ["src/composables/orders/*"],
+			"@/composables/loyalty/*": ["src/composables/loyalty/*"],
+			"@/composables/utils/*": ["src/composables/utils/*"],
+			"@/data/*": ["src/data/*"],
+			"@/pages/*": ["src/pages/*"]
+		},
+		"target": "esnext",
+		"module": "esnext",
+		"moduleResolution": "node",
+		"jsx": "preserve",
+		"lib": ["esnext", "dom"]
+	},
+	"include": ["src/**/*"],
+	"exclude": ["node_modules", "dist"]
+}
+

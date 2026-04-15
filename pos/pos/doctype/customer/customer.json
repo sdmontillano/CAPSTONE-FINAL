@@ -1,0 +1,84 @@
+{
+  "actions": [],
+  "allow_rename": 1,
+  "autoname": "Prompt",
+  "creation": "2025-09-13 09:30:07.223146",
+  "doctype": "DocType",
+  "engine": "InnoDB",
+  "field_order": [
+    "name1",
+    "contact_number",
+    "customer_type",
+    "loyalty_card",
+    "user_account"
+  ],
+  "fields": [
+    {
+      "fieldname": "name1",
+      "fieldtype": "Data",
+      "label": "Name",
+      "unique": 1
+    },
+    {
+      "fieldname": "contact_number",
+      "fieldtype": "Data",
+      "label": "Contact Number"
+    },
+    {
+      "fieldname": "customer_type",
+      "fieldtype": "Data",
+      "label": "Customer Type"
+    },
+    {
+      "fieldname": "loyalty_card",
+      "fieldtype": "Link",
+      "label": "Loyalty Card",
+      "options": "Loyalty Card"
+    },
+    {
+      "fieldname": "user_account",
+      "fieldtype": "Link",
+      "label": "User Account",
+      "options": "User"
+    }
+  ],
+  "grid_page_length": 50,
+  "index_web_pages_for_search": 1,
+  "links": [],
+  "modified": "2025-11-11 19:05:42.732348",
+  "modified_by": "Administrator",
+  "module": "Pos",
+  "name": "Customer",
+  "naming_rule": "By fieldname",
+  "owner": "Administrator",
+  "permissions": [
+    {
+      "create": 1,
+      "delete": 1,
+      "email": 1,
+      "export": 1,
+      "print": 1,
+      "read": 1,
+      "report": 1,
+      "role": "System Manager",
+      "share": 1,
+      "write": 1
+    },
+    {
+      "create": 1,
+      "delete": 1,
+      "email": 1,
+      "export": 1,
+      "print": 1,
+      "read": 1,
+      "report": 1,
+      "role": "Customer",
+      "share": 1,
+      "write": 1
+    }
+  ],
+  "row_format": "Dynamic",
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "states": []
+}
